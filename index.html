@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Küçük Armağan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: url("senin-fotografin.jpg") no-repeat center center/cover;
+      position: relative;
+      font-family: 'Montserrat', sans-serif;
+    }
+    body::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.55); /* fotoğrafın üstüne hafif karartma */
+    }
+    .card {
+      position: relative;
+      z-index: 2;
+      max-width: 750px;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 40px;
+      text-align: center;
+      color: #fff;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+    }
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 42px;
+      margin-bottom: 20px;
+      color: #ffe680;
+    }
+    p {
+      font-size: 19px;
+      line-height: 1.7;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Seninle Yapılan En Güzel Yolculuk</h1>
+    <p>
+      “Her yolculuğun bir eşlikçisi olur; kimi şarkılarla, kimi anılarla, kimi de sessiz bir huzurla. 
+      Benim en büyük yolculuğum seninle, en güvenilir eşlikçim de kalbin. 
+      Bu küçük armağan sadece adımlarına eşlik etsin; asıl yükünü ise her zaman ben taşımaya hazırım.”
+    </p>
+  </div>
+</body>
+</html>
